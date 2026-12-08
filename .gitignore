@@ -1,0 +1,4 @@
+# Keep unencrypted local iCloud files and personal history out of GitHub
+training_plan.html
+training_history.json
+.DS_Store
