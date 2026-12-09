@@ -2,4 +2,5 @@
 training_plan.html
 *.json
 *.txt
+*.md
 .DS_Store
